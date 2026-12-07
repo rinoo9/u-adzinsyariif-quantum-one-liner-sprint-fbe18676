@@ -4,14 +4,12 @@
 
 # Quantum One-Liner Sprint
 
-One quantum joke, one line, 109 characters:
+An entry for the [make.fun](https://make.fun) bounty **Quantum One-Liner Sprint**: one joke line about quantum computing.
 
-> I asked my quantum laptop for the Wi-Fi password. It gave me every password except the one for this universe.
+`main.py` writes the line to `/output/entry.txt`:
 
-The machine knows the answer in every universe at once — just not in the one where you actually need it.
+> My quantum computer runs every possible fix at once — and somehow still ships the one where prod is down.
 
-Run `python3 main.py` and it writes the joke to `entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+Run it with `python3 main.py`.
 
-Built for the [Quantum One-Liner Sprint](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676) bounty on make.fun.
-
-A superposition of helpful and useless — until you observe the Wi-Fi, at which point it collapses into useless.
+The joke: a quantum computer tries every fix in parallel — and still picks the broken one.
